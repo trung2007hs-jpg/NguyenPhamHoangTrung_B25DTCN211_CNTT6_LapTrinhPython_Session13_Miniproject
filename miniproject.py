@@ -1,4 +1,3 @@
-# Khởi tạo dữ liệu mẫu ban đầu
 vehicles = [
     {'id': 1, 'plate': '29A-12345', 'type': 1, 'entry_time': 8}, 
     {'id': 2, 'plate': '30B-99999', 'type': 2, 'entry_time': 9} 
@@ -123,7 +122,7 @@ while True:
                 except ValueError:
                     print('[Lỗi]: Định dạng giờ không hợp lệ! Vui lòng nhập số nguyên.')
             
-            fee = 15000 if found_vehicle['type'] == 1 else 50000
+            fee = 5000 if found_vehicle['type'] == 1 else 15000
             print(f"Tổng phí phải trả: {fee} VNĐ")
             
             vehicles.remove(found_vehicle)
